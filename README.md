@@ -1,118 +1,20 @@
 
 
-# Hi there, I'm Bondada Raja sri yasaswini 👋
+# 💫 About Me:
+# Hi there, I'm Bondada Raja sri yasaswini 👋<br><br>## 👨‍🎓 About Me<br><br>* 🎓 B.Tech Computer Science Engineering student with 8.99 cgpa (Graduating in 2027)<br>* 🏫 Studying at Sri Vasavi Engineering College, Andhra Pradesh, India<br>* 💻 Passionate about software engineering, artificial intelligence, and building real-world applications<br>* 🌱 Currently learning Java Full Stack Development, Data Structures & Algorithms, Spring Boot, and Generative AI<br>* 🚀 Enthusiastic about solving real-world problems through technology<br>* 💼 Freelance developer who has successfully built projects for clients<br><br>---<br><br>## 🛠️ Technical Skills<br><br>### Languages<br><br>* Java<br>* Python<br>* SQL<br>* JavaScript<br>* HTML & CSS<br><br>### Core Concepts<br><br>* Object-Oriented Programming (OOP)<br>* Data Structures & Algorithms<br>* Database Management Systems (DBMS)<br>* Operating Systems<br>* Computer Networks<br>* Multithreading & Concurrency<br><br>### Tools & Technologies<br><br>* Git & GitHub<br>* VS Code<br>* MySQL<br>* Spring Boot<br>* OpenCV<br><br>---<br><br>## 🤖 Areas of Interest<br><br>* Artificial Intelligence<br>* Machine Learning<br>* Generative AI<br>* Large Language Models (LLMs)<br>* Retrieval-Augmented Generation (RAG)<br>* System Design<br><br>---<br><br>## 🚀 Featured Projects<br><br>### 🛡️ Multi-Fraud Layer AI Detection System<br><br>* Built an intelligent fraud detection system using machine learning techniques.<br>* Detects suspicious transactions using multiple verification layers.<br>* Focused on improving security and reducing false positives.<br><br>### 💧 Neer Shuddhi<br><br>* Smart water management and purification project.<br>* Designed to monitor water quality and provide cleaner water solutions.<br>* Focused on sustainability and real-world impact.<br><br>### 📚 Library Management System<br><br>* Industry-level Java application with object-oriented architecture.<br>* Supports book management, issue tracking, and database integration.<br><br>### 🎓 Smart Attendance System<br><br>* Face-recognition-based attendance system using computer vision.<br>* Automates attendance tracking and improves efficiency.<br><br>---<br><br>## 💼 Freelance Experience<br><br>* Developed software solutions for clients independently.<br>* Delivered customized projects based on client requirements.<br>* Worked on end-to-end development, from design to deployment.<br>* Successfully completed paid projects and gained practical industry experience.<br><br>---<br><br>## 🏆 Certifications<br><br>* Microsoft Azure Fundamentals (AZ-900)<br>* Salesforce Developer Certification<br>* Infosys Springboard Internship<br><br>---<br><br>## 🎯 Career Goals<br><br>* Become a skilled software engineer.<br>* Master Java Full Stack Development.<br>* Build scalable AI-powered applications.<br>* Contribute to open-source projects.<br>* Secure exciting opportunities in the tech industry.<br><br>---<br><br>## 📫 Connect With Me<br><br>* GitHub: https://github.com/Raji-11<br>* LinkedIn: https://www.linkedin.com/in/bondada-raji-96b1812ba?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app<br><br>---<br><br>## ⚡ Fun Fact<br><br>I love transforming ideas into real-world applications and continuously exploring emerging technologies in software engineering and artificial intelligence.<br>
 
-## 👨‍🎓 About Me
 
-* 🎓 B.Tech Computer Science Engineering student with 8.99 cgpa (Graduating in 2027)
-* 🏫 Studying at Sri Vasavi Engineering College, Andhra Pradesh, India
-* 💻 Passionate about software engineering, artificial intelligence, and building real-world applications
-* 🌱 Currently learning Java Full Stack Development, Data Structures & Algorithms, Spring Boot, and Generative AI
-* 🚀 Enthusiastic about solving real-world problems through technology
-* 💼 Freelance developer who has successfully built projects for clients
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Raji B) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bondadaraji10@gmail.com) 
 
----
-
-## 🛠️ Technical Skills
-
-### Languages
-
-* Java
-* Python
-* SQL
-* JavaScript
-* HTML & CSS
-
-### Core Concepts
-
-* Object-Oriented Programming (OOP)
-* Data Structures & Algorithms
-* Database Management Systems (DBMS)
-* Operating Systems
-* Computer Networks
-* Multithreading & Concurrency
-
-### Tools & Technologies
-
-* Git & GitHub
-* VS Code
-* MySQL
-* Spring Boot
-* OpenCV
+# 💻 Tech Stack:
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Raji-11&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Raji-11&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Raji-11&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
+[![](https://komarev.com/ghpvc/?username=Raji-11&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## 🤖 Areas of Interest
-
-* Artificial Intelligence
-* Machine Learning
-* Generative AI
-* Large Language Models (LLMs)
-* Retrieval-Augmented Generation (RAG)
-* System Design
-
----
-
-## 🚀 Featured Projects
-
-### 🛡️ Multi-Fraud Layer AI Detection System
-
-* Built an intelligent fraud detection system using machine learning techniques.
-* Detects suspicious transactions using multiple verification layers.
-* Focused on improving security and reducing false positives.
-
-### 💧 Neer Shuddhi
-
-* Smart water management and purification project.
-* Designed to monitor water quality and provide cleaner water solutions.
-* Focused on sustainability and real-world impact.
-
-### 📚 Library Management System
-
-* Industry-level Java application with object-oriented architecture.
-* Supports book management, issue tracking, and database integration.
-
-### 🎓 Smart Attendance System
-
-* Face-recognition-based attendance system using computer vision.
-* Automates attendance tracking and improves efficiency.
-
----
-
-## 💼 Freelance Experience
-
-* Developed software solutions for clients independently.
-* Delivered customized projects based on client requirements.
-* Worked on end-to-end development, from design to deployment.
-* Successfully completed paid projects and gained practical industry experience.
-
----
-
-## 🏆 Certifications
-
-* Microsoft Azure Fundamentals (AZ-900)
-* Salesforce Developer Certification
-* Infosys Springboard Internship
-
----
-
-## 🎯 Career Goals
-
-* Become a skilled software engineer.
-* Master Java Full Stack Development.
-* Build scalable AI-powered applications.
-* Contribute to open-source projects.
-* Secure exciting opportunities in the tech industry.
-
----
-
-## 📫 Connect With Me
-
-* GitHub: https://github.com/Raji-11
-* LinkedIn: Add your LinkedIn profile here
-
----
-
-## ⚡ Fun Fact
-
-I love transforming ideas into real-world applications and continuously exploring emerging technologies in software engineering and artificial intelligence.
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
