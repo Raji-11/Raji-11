@@ -1,20 +1,363 @@
+<div align="center">
 
+<!-- ANIMATED HEADER -->
 
-# 💫 About Me:
-# Hi there, I'm Bondada Raja sri yasaswini 👋<br><br>## 👨‍🎓 About Me<br><br>* 🎓 B.Tech Computer Science Engineering student with 8.99 cgpa (Graduating in 2027)<br>* 🏫 Studying at Sri Vasavi Engineering College, Andhra Pradesh, India<br>* 💻 Passionate about software engineering, artificial intelligence, and building real-world applications<br>* 🌱 Currently learning Java Full Stack Development, Data Structures & Algorithms, Spring Boot, and Generative AI<br>* 🚀 Enthusiastic about solving real-world problems through technology<br>* 💼 Freelance developer who has successfully built projects for clients<br><br>---<br><br>## 🛠️ Technical Skills<br><br>### Languages<br><br>* Java<br>* Python<br>* SQL<br>* JavaScript<br>* HTML & CSS<br><br>### Core Concepts<br><br>* Object-Oriented Programming (OOP)<br>* Data Structures & Algorithms<br>* Database Management Systems (DBMS)<br>* Operating Systems<br>* Computer Networks<br>* Multithreading & Concurrency<br><br>### Tools & Technologies<br><br>* Git & GitHub<br>* VS Code<br>* MySQL<br>* Spring Boot<br>* OpenCV<br><br>---<br><br>## 🤖 Areas of Interest<br><br>* Artificial Intelligence<br>* Machine Learning<br>* Generative AI<br>* Large Language Models (LLMs)<br>* Retrieval-Augmented Generation (RAG)<br>* System Design<br><br>---<br><br>## 🚀 Featured Projects<br><br>### 🛡️ Multi-Fraud Layer AI Detection System<br><br>* Built an intelligent fraud detection system using machine learning techniques.<br>* Detects suspicious transactions using multiple verification layers.<br>* Focused on improving security and reducing false positives.<br><br>### 💧 Neer Shuddhi<br><br>* Smart water management and purification project.<br>* Designed to monitor water quality and provide cleaner water solutions.<br>* Focused on sustainability and real-world impact.<br><br>### 📚 Library Management System<br><br>* Industry-level Java application with object-oriented architecture.<br>* Supports book management, issue tracking, and database integration.<br><br>### 🎓 Smart Attendance System<br><br>* Face-recognition-based attendance system using computer vision.<br>* Automates attendance tracking and improves efficiency.<br><br>---<br><br>## 💼 Freelance Experience<br><br>* Developed software solutions for clients independently.<br>* Delivered customized projects based on client requirements.<br>* Worked on end-to-end development, from design to deployment.<br>* Successfully completed paid projects and gained practical industry experience.<br><br>---<br><br>## 🏆 Certifications<br><br>* Microsoft Azure Fundamentals (AZ-900)<br>* Salesforce Developer Certification<br>* Infosys Springboard Internship<br><br>---<br><br>## 🎯 Career Goals<br><br>* Become a skilled software engineer.<br>* Master Java Full Stack Development.<br>* Build scalable AI-powered applications.<br>* Contribute to open-source projects.<br>* Secure exciting opportunities in the tech industry.<br><br>---<br><br>## 📫 Connect With Me<br><br>* GitHub: https://github.com/Raji-11<br>* LinkedIn: https://www.linkedin.com/in/bondada-raji-96b1812ba?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app<br><br>---<br><br>## ⚡ Fun Fact<br><br>I love transforming ideas into real-world applications and continuously exploring emerging technologies in software engineering and artificial intelligence.<br>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=210&section=header&text=B.%20RAJASRI%20YASASWINI&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Computer%20Science%20Engineering%20Student%20%7C%20Java%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=62&descSize=16&animation=fadeIn" />
 
+<!-- TYPING ANIMATION -->
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Raji B) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bondadaraji10@gmail.com) 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1000&color=A78BFA&center=true&vCenter=true&width=700&lines=Building+real-world+applications;Java+%7C+AI%2FML+%7C+Problem+Solving;Currently+learning+Spring+Boot;Open+to+Opportunities" alt="Typing SVG" />
+</a>
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Raji-11&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Raji-11&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Raji-11&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/><br/>
+
+<!-- PROFILE VIEWS -->
+
+<img src="https://komarev.com/ghpvc/?username=Raji-11&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS" />
+
+</div>
 
 ---
-[![](https://komarev.com/ghpvc/?username=Raji-11&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<!-- ABOUT ME -->
+
+<img align="right" width="280" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
+
+## `> whoami`
+
+```yaml
+name        : B. Rajasri Yasaswini
+role        : Computer Science Engineering Student
+college     : Sri Vasavi Engineering College
+graduation  : 2027
+cgpa        : 8.99
+focus       : Java Development · AI/ML · Problem Solving
+learning    : Java Full Stack · DSA · Spring Boot · Generative AI
+experience  : Freelance Developer
+status      : Open to Opportunities
+```
+
+<br clear="right"/>
+
+---
+
+## `> current --focus`
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="100%">
+
+### 🚀 Currently Building & Learning
+
+**Java Full Stack Development**
+
+Strengthening my foundations in **Java, DSA, backend development, Spring Boot, and Generative AI** while building practical applications and solving real-world problems.
+
+<br/>
+
+`Java` · `DSA` · `Spring Boot` · `Generative AI`
+
+</td>
+</tr>
+</table>
+
+</div>
+
+---
+
+## `> ls ./projects`
+
+<div align="center">
+
+<table>
+<tr>
+
+<td align="center" width="50%">
+
+### 🥇 GeoShield / Bhushakthi AI
+
+**AI-Based Early Warning & Landslide Risk Monitoring System**
+
+> Disaster-management solution developed during a **24-hour Smart India Hackathon**, focused on early warning and landslide-risk monitoring in the North Eastern Region.
+
+🏆 **1st Prize — Smart India Hackathon**
+
+💻 **Contribution:** Frontend Development
+
+🎯 **Theme:** Disaster Management
+
+</td>
+
+<td align="center" width="50%">
+
+### 💧 NeerShuddh
+
+**AI Groundwater Safety System**
+
+> AI-powered groundwater monitoring platform designed to detect contamination early using field inputs, image uploads, and machine learning.
+
+🔍 Early contamination detection
+
+🤖 Machine Learning
+
+📊 Monitoring & alert generation
+
+🔗 [![View Repo](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Raji-11/NeerShuddh-ai-groundwater-safety-system)
+
+</td>
+
+</tr>
+
+<tr>
+
+<td align="center" width="50%">
+
+### 🎓 Smart Attendance System
+
+**Face Recognition Based Attendance System**
+
+> Automated attendance solution using computer vision and face recognition to simplify attendance tracking and improve efficiency.
+
+💻 **Contribution:** Frontend + Development
+
+✅ **Status:** Completed
+
+</td>
+
+<td align="center" width="50%">
+
+### 🛡️ VisionSafe
+
+**Intelligent Real-Time Visual Safety System**
+
+> A real-time workplace safety system designed to detect essential PPE such as helmets, gloves, vests, and masks using computer vision and deep learning.
+
+🤖 YOLO · PyTorch · OpenCV
+
+⚡ FastAPI · MySQL · React
+
+🚧 **Status:** Currently Developing
+
+</td>
+
+</tr>
+</table>
+
+</div>
+
+---
+
+## `> cat tech_stack.json`
+
+<div align="center">
+
+### 💻 Languages
+
+[![Java](https://skillicons.dev/icons?i=java)](https://www.java.com/)
+[![Python](https://skillicons.dev/icons?i=python)](https://www.python.org/)
+[![JavaScript](https://skillicons.dev/icons?i=javascript)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![C](https://skillicons.dev/icons?i=c)](https://en.cppreference.com/w/c)
+[![HTML](https://skillicons.dev/icons?i=html)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS](https://skillicons.dev/icons?i=css)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
+### 🧠 AI / Computer Vision
+
+[![OpenCV](https://skillicons.dev/icons?i=opencv)](https://opencv.org/)
+
+**Machine Learning · Generative AI · LLMs · RAG**
+
+### 🗄️ Databases
+
+[![MySQL](https://skillicons.dev/icons?i=mysql)](https://www.mysql.com/)
+[![MongoDB](https://skillicons.dev/icons?i=mongodb)](https://www.mongodb.com/)
+
+### 🛠️ Tools
+
+[![Git](https://skillicons.dev/icons?i=git)](https://git-scm.com/)
+[![GitHub](https://skillicons.dev/icons?i=github)](https://github.com/)
+[![VS Code](https://skillicons.dev/icons?i=vscode)](https://code.visualstudio.com/)
+[![Vercel](https://skillicons.dev/icons?i=vercel)](https://vercel.com/)
+
+</div>
+
+---
+
+## `> core_cs.exe`
+
+<div align="center">
+
+|    🧩 Core Concept    |    🧩 Core Concept    |   🧩 Core Concept  |
+| :-------------------: | :-------------------: | :----------------: |
+|        **OOP**        |        **DSA**        |      **DBMS**      |
+| **Operating Systems** | **Computer Networks** | **Multithreading** |
+|    **Concurrency**    |  **Problem Solving**  |       **SQL**      |
+
+</div>
+
+---
+
+## `> ai --interests`
+
+<div align="center">
+
+![AI](https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge)
+![ML](https://img.shields.io/badge/Machine_Learning-302B63?style=for-the-badge)
+![GenAI](https://img.shields.io/badge/Generative_AI-A78BFA?style=for-the-badge)
+![LLM](https://img.shields.io/badge/LLMs-6D28D9?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-4C1D95?style=for-the-badge)
+![System Design](https://img.shields.io/badge/System_Design-312E81?style=for-the-badge)
+
+</div>
+
+---
+
+## `> experience --freelance`
+
+<div align="center">
+
+### 💼 Freelance Developer
+
+**1 Paid Client Project**
+
+> Developed and delivered a customized software solution based on client requirements, gaining practical experience in building and delivering real-world applications.
+
+</div>
+
+---
+
+## `> achievements`
+
+<div align="center">
+
+🏆 **Semester Topper**
+
+<br/>
+
+🥇 **1st Prize — Smart India Hackathon**
+
+<br/>
+
+💰 **Cash Prize — Academic & Hackathon Achievement**
+
+<br/>
+
+🎓 **8.99 CGPA**
+
+</div>
+
+---
+
+## `> certifications`
+
+<div align="center">
+
+☁️ **Microsoft Azure Fundamentals — AZ-900**
+
+  •  
+
+⚡ **Salesforce Developer Certification**
+
+  •  
+
+💻 **Infosys Springboard Internship**
+
+</div>
+
+---
+
+## `> currently_learning`
+
+<div align="center">
+
+```text
+Java Full Stack Development
+        ↓
+Data Structures & Algorithms
+        ↓
+Spring Boot
+        ↓
+Generative AI
+```
+
+</div>
+
+---
+
+## `> github --stats`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.shion.dev/api?username=Raji-11&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false" />
+
+<img width="49%" src="https://streak-stats.demolab.com/?user=Raji-11&theme=tokyonight&hide_border=true&ring=7C3AED&fire=A78BFA&currStreakLabel=A78BFA" />
+
+<br/><br/>
+
+<img width="45%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=Raji-11&theme=tokyonight&hide_border=true&include_all_commits=false&count_private=false&layout=compact" />
+
+</div>
+
+---
+
+## `> contribution_graph`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Raji-11/Raji-11/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Raji-11/Raji-11/output/github-snake.svg">
+  <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/Raji-11/Raji-11/output/github-snake.svg">
+</picture>
+
+</div>
+
+---
+
+## `> mindset.txt`
+
+<div align="center">
+
+### ✨ *“Without dreams, we have nothing.”*
+
+</div>
+
+---
+
+## `> ping --connect`
+
+<div align="center">
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Bondada_Rajasri-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/bondada-rajasri-96b1812ba/)
+
+ 
+
+[![Gmail](https://img.shields.io/badge/Gmail-bondadaraji10%40gmail.com-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:bondadaraji10@gmail.com)
+
+ 
+
+[![GitHub](https://img.shields.io/badge/GitHub-Raji--11-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Raji-11)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 Thanks for visiting my profile!
+
+**Keep Learning · Keep Building · Keep Dreaming 🚀**
+
+</div>
+
+<!-- FOOTER WAVE -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
+
+<!--
+Profile README designed for:
+B. Rajasri Yasaswini
+Computer Science Engineering Student | Java Developer | AI/ML Enthusiast
+-->
